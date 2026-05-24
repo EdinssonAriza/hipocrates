@@ -1,0 +1,13 @@
+service-account.json
+keystore.jks
+*.aab
+*.apk
+build/
+.dart_tool/
+.idea/
+venv/
+*.png
+*.jpg
+*.jpeg
+WhatsApp*
+Pasted*
